@@ -12,4 +12,3 @@
 
 ## Table of contents
 - [Installation](https://github.com/g5ostXa/hyprarch2/wiki/Installation)
-- [Post-installation](https://github.com/g5ostXa/hyprarch2/wiki/Post%E2%80%90installation)
