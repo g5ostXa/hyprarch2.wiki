@@ -11,7 +11,7 @@ $ cd hyprarch2 && ./install.sh
 ```
 
 ## ➜ Hyprland 
-- To start [hyprland](https://hyprland.org) from tty
+- Start [hyprland](https://hyprland.org) from tty
 ```
 $ Hyprland
 ```
