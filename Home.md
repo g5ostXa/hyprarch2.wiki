@@ -1,2 +1,1 @@
 ## Table of contents
-- firejail
