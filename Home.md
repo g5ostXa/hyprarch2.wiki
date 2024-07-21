@@ -4,12 +4,13 @@
 
 <div align="left">
 
+## Disclaimer
 > This is my personal Arch base and Hyprland config. There is absolutely no guarantee that this will work on any other system.  
 > **Make sure to backup your current configuration before proceeding.**  
 
 </div>
 
-Table of contents
+## Table of contents
 - [Preparation](https://github.com/g5ostXa/hyprarch2/wiki/Preparation)
 - [Installation](https://github.com/g5ostXa/hyprarch2/wiki/Installation)
 - [Post-installation]()
