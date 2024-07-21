@@ -10,6 +10,6 @@
 </div>
 
 Table of contents
-- [Preparation]()
+- [Preparation](https://github.com/g5ostXa/hyprarch2/wiki/Preparation)
 - [Installation]()
 - [Post-installation]()
