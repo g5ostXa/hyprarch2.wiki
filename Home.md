@@ -11,5 +11,5 @@
 
 Table of contents
 - [Preparation](https://github.com/g5ostXa/hyprarch2/wiki/Preparation)
-- [Installation]()
+- [Installation](https://github.com/g5ostXa/hyprarch2/wiki/Installation)
 - [Post-installation]()
