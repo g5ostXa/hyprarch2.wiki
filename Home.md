@@ -1,3 +1,10 @@
-This is my personal Arch base and Hyprland config. There is absolutely no guarantee that this will work on any other system.
+<div align="left">
+    <img src="https://user-images.githubusercontent.com/25181517/186884156-e63da389-f3e1-4dca-a6c1-d76e886ba22a.png" width="200" height="200"/>
+</div>  
 
-**Make sure to back up your current configuration before proceeding.**
+<div align="left">
+
+This is my personal Arch base and Hyprland config. There is absolutely no guarantee that this will work on any other system.  
+**Make sure to back up your current configuration before proceeding.**  
+
+</div>
