@@ -10,3 +10,6 @@
 </div>
 
 Table of contents
+- [Preparation]()
+- [Installation]()
+- [Post-installation]()
