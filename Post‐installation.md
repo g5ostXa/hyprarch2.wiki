@@ -22,7 +22,7 @@ $ Hyprland
 [update_pkgs_lists.sh](https://github.com/g5ostXa/hyprarch2/blob/master/src/Scripts/update_pkgs_lists.sh)
 
 ```
-$ update-pkgs-lists
+$ update-pkgs-lists (Optional)
 ```
 
 ## ⚙️ Systemd services and timers
@@ -31,25 +31,23 @@ You can find the services and timers that I use on hyprarch2 [here](https://gith
 > [!NOTE]
 > UFW stands for uncomplicated firewall. You can find how to install, configure and enable it [here](https://github.com/g5ostXa/hyprarch2/wiki/Secure#%EF%B8%8F-ufw-config)
 
-Enable `example.service` on next boot
+- Enable `example.service` on next boot
 ```
 $ sudo systemctl enable example.service 
 ```
 
-Enable `example.timer` on next boot
+- Enable `example.timer` on next boot
 ```
 $ sudo systemctl enable example.timer
 ```
 
-You can use the `--now` flag to enable and start the service or timer at run time
+- You can use the `--now` flag to enable and start the service or timer at run time
 ```
 $ sudo systemctl enable --now example.service
 $ sudo systemctl enable --now example.timer
 ```
-
-## ➜ Errorcheck
 [checkerrors.sh](https://github.com/g5ostXa/hyprarch2/blob/master/src/Scripts/checkerrors.sh)
-
+- If you have installed hyprarch2, you can check for errors that might have occured while enabling some systemd services
 ```
 $ errcheck
 ```
