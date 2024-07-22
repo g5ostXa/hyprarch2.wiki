@@ -1,3 +1,9 @@
+## ➜ Hyprland 
+- Start [hyprland](https://hyprland.org) from tty
+```
+$ Hyprland
+```
+
 ## ⌨️ Some useful keybinds
 - `SUPER` + `B` : Firefox
 - `SUPER` + `RETURN` : Alacritty
