@@ -25,7 +25,7 @@ $ Hyprland
 $ update-pkgs-lists
 ```
 
-## Errorcheck
+## ➜ Errorcheck
 [checkerrors.sh](https://github.com/g5ostXa/hyprarch2/blob/master/src/Scripts/checkerrors.sh)
 
 ```
