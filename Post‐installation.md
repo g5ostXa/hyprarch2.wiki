@@ -3,8 +3,8 @@
 ```
 $ Hyprland
 ```
-
 ## ⌨️ Some useful keybinds
+[keybindings.conf](https://github.com/g5ostXa/hyprarch2/blob/master/dotfiles/hypr/conf/keybindings.conf)
 - `SUPER` + `B` : Firefox
 - `SUPER` + `RETURN` : Alacritty
 - `SUPER` + `CTRL` + `RETURN` : Rofi 
