@@ -41,7 +41,7 @@ Enable `example.timer` on next boot
 $ sudo systemctl enable example.timer
 ```
 
-You can use the `--now` flag to enable and start the service/timer on the spot
+You can use the `--now` flag to enable and start the service or timer at run time
 ```
 $ sudo systemctl enable --now example.service
 $ sudo systemctl enable --now example.timer
