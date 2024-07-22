@@ -32,3 +32,5 @@ $ update-pkgs-lists
 $ errcheck
 ```
 
+## ⚙️ Systemd services and timers
+[systemd services and timers list](https://github.com/g5ostXa/hyprarch2/blob/master/docs/systemd/services-timers.txt)
