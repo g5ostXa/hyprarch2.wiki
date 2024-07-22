@@ -29,7 +29,7 @@ $ update-pkgs-lists
 You can find the services and timers that I use on hyprarch2 [here](https://github.com/g5ostXa/hyprarch2/blob/master/docs/systemd/services-timers.txt)
 
 > [!NOTE]
-> - UFW stands for uncomplicated firewall. You can find in datails how to install, configure and enabling it [here](https://github.com/g5ostXa/hyprarch2/wiki/Secure#%EF%B8%8F-ufw-config)
+> UFW stands for uncomplicated firewall. You can find how to install, configure and enable it [here](https://github.com/g5ostXa/hyprarch2/wiki/Secure#%EF%B8%8F-ufw-config)
 
 Enable `example.service` on next boot
 ```
