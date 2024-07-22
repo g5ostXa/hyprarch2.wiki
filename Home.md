@@ -12,4 +12,7 @@
 
 ## Table of contents
 - [Installation](https://github.com/g5ostXa/hyprarch2/wiki/Installation)
+    * [Setup and Install](https://github.com/g5ostXa/hyprarch2/wiki/Installation#%EF%B8%8F-setup-and-install)
 - [Post-installation](https://github.com/g5ostXa/hyprarch2/wiki/Post%E2%80%90installation)
+    * [Hyprland](https://github.com/g5ostXa/hyprarch2/wiki/Post%E2%80%90installation#-hyprland)
+    * [Some useful keybinds](https://github.com/g5ostXa/hyprarch2/wiki/Post%E2%80%90installation#%EF%B8%8F-some-useful-keybinds)
