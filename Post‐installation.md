@@ -17,12 +17,12 @@ $ Hyprland
 - `SUPER` + `F` : Fullscreen
 - `SUPER` + `T` : Togglefloating
 
-## 📦 Update package lists
+## 📦 Update package lists (Optional)
 
 [update_pkgs_lists.sh](https://github.com/g5ostXa/hyprarch2/blob/master/src/Scripts/update_pkgs_lists.sh)
 
 ```
-$ update-pkgs-lists (Optional)
+$ update-pkgs-lists
 ```
 
 ## ⚙️ Systemd services and timers
