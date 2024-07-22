@@ -31,12 +31,12 @@ $ update-pkgs-lists
 > [!NOTE]
 > - UFW stands for uncomplicated firewall. You can find in datails how to install, configure and enabling it [here](https://github.com/g5ostXa/hyprarch2/wiki/Secure#%EF%B8%8F-ufw-config)
 
-Enable example.service
+Enable `example.service` on next boot
 ```
 $ sudo systemctl enable example.service 
 ```
 
-Enable example.timer
+Enable `example.timer` on next boot
 ```
 $ sudo systemctl enable example.timer
 ```
