@@ -34,3 +34,19 @@ $ errcheck
 
 ## ⚙️ Systemd services and timers
 [systemd services and timers list](https://github.com/g5ostXa/hyprarch2/blob/master/docs/systemd/services-timers.txt)
+
+Enable example.service
+```
+$ sudo systemctl enable example.service 
+```
+
+Enable example.timer
+```
+$ sudo systemctl enable example.timer
+```
+
+You can use the flag `--now` to enable and start the service/timer on the spot
+```
+$ sudo systemctl enable --now example.service
+$ sudo systemctl enable --now example.timer
+```
