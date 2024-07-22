@@ -11,11 +11,3 @@ $ cd Downloads
 $ git clone --depth 1 git@github.com:g5ostXa/hyprarch2.git
 $ cd hyprarch2 && ./install.sh
 ```
-
-## ➜ Hyprland 
-- Start [hyprland](https://hyprland.org) from tty
-```
-$ Hyprland
-```
-
-## 
