@@ -28,6 +28,9 @@ $ update-pkgs-lists
 ## ⚙️ Systemd services and timers
 [systemd services and timers list](https://github.com/g5ostXa/hyprarch2/blob/master/docs/systemd/services-timers.txt)
 
+> [!NOTE]
+> - UFW stands for uncomplicated firewall. You can find in datails how to install, configure and enabling it [here](https://github.com/g5ostXa/hyprarch2/wiki/Secure#%EF%B8%8F-ufw-config)
+
 Enable example.service
 ```
 $ sudo systemctl enable example.service 
