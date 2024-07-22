@@ -25,13 +25,6 @@ $ Hyprland
 $ update-pkgs-lists
 ```
 
-## ➜ Errorcheck
-[checkerrors.sh](https://github.com/g5ostXa/hyprarch2/blob/master/src/Scripts/checkerrors.sh)
-
-```
-$ errcheck
-```
-
 ## ⚙️ Systemd services and timers
 [systemd services and timers list](https://github.com/g5ostXa/hyprarch2/blob/master/docs/systemd/services-timers.txt)
 
@@ -49,4 +42,11 @@ You can use the flag `--now` to enable and start the service/timer on the spot
 ```
 $ sudo systemctl enable --now example.service
 $ sudo systemctl enable --now example.timer
+```
+
+## ➜ Errorcheck
+[checkerrors.sh](https://github.com/g5ostXa/hyprarch2/blob/master/src/Scripts/checkerrors.sh)
+
+```
+$ errcheck
 ```
