@@ -1,4 +1,4 @@
-## ⚙️ Setup and Install
+## ➜ Preparation and Install
 > [!IMPORTANT]
 > - If installing in virt-manager, please verify that `3D acceleration` is enabled in `Video Virtio` and the `Listen type` is set to `None` in `Display Spice`
 
