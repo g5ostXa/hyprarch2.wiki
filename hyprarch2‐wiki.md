@@ -1,2 +1,2 @@
 
-   
+   ## hyprarch2 wiki
