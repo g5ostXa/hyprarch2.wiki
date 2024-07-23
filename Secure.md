@@ -8,7 +8,7 @@ Then, run the following commands to add basic rules
 ```
 $ sudo ufw default deny incoming
 $ sudo ufw default allow outgoing
-$ sudo ufw allow ssh (optional)
+$ sudo ufw allow ssh
 ```
 Finally, enable UFW
 ```
