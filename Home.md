@@ -6,3 +6,6 @@ This is my personal arch/hyprland install and there is absolutely no guarentee t
 The programs used, the hardware spechs and the configurations are specific to my personal needs.
 
 **Make sure to back up your system before proceeding**.
+
+## Installation
+You can find all the info you need to install hyprarch2 [here](https://github.com/g5ostXa/hyprarch2/blob/master/README.md)
