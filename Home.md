@@ -1,4 +1,4 @@
- <img src="https://github.com/g5ostXa/hyprarch2/blob/master/assets/hyprarch2.png" width="200" height="200"/>
+ <img src="https://github.com/g5ostXa/hyprarch2/blob/master/assets/hyprarch2.png" width="300" height="300"/>
 
 ## Disclaimer
 This is my personal `arch/hyprland` install and there is absolutely no guarentee that it will work on any other system.
