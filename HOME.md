@@ -7,4 +7,5 @@
 <br>
 
 > [!NOTE]
-> The wiki is under contruction, thank you for your patience
+> The wiki is under contruction, thank you for your patience.
+> If you have any suggestions for a specific documentation, let us know! 
